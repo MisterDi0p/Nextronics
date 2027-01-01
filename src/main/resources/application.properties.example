@@ -1,0 +1,5 @@
+spring.datasource.url=jdbc:postgresql://localhost:5433/ecommerce_db
+spring.datasource.username=postgres
+spring.datasource.password=TON_MOT_DE_PASSE
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
